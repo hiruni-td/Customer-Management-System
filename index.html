@@ -37,6 +37,68 @@
             </div>
         </header>
 
+        <section class="page active" id="page-dashboard">
+            <div class="welcome">
+                <div>
+                    <h2>Welcome back 👋</h2>
+                    <p id="welcomeDate"></p>
+                </div>
+                <button class="btn light" data-goto="customers"><i class="fa-solid fa-address-book"></i> Manage
+                    customers</button>
+            </div>
+            <div class="stats">
+                <div class="card stat"><i class="fa-solid fa-users c1"></i>
+                    <div><span>Total customers</span><strong id="statTotal">0</strong></div>
+                </div>
+                <div class="card stat"><i class="fa-solid fa-user-check c2"></i>
+                    <div><span>Active</span><strong id="statActive">0</strong></div>
+                </div>
+                <div class="card stat"><i class="fa-solid fa-user-slash c3"></i>
+                    <div><span>Inactive</span><strong id="statInactive">0</strong></div>
+                </div>
+                <div class="card stat"><i class="fa-solid fa-user-plus c4"></i>
+                    <div><span>New (last 30 days)</span><strong id="statNew">0</strong></div>
+                </div>
+            </div>
+            <div class="grid2">
+                <div class="card">
+                    <h3>Customer activity</h3>
+                    <p class="muted">New registrations per month</p>
+                    <div class="bars" id="activityBars"></div>
+                </div>
+                <div class="card">
+                    <h3>Status split</h3>
+                    <p class="muted">Active vs inactive</p>
+                    <div class="donut-wrap">
+                        <div class="donut" id="donut"><span id="donutPct">0%</span></div>
+                        <ul class="legend">
+                            <li><i class="dot a"></i>Active <b id="legActive">0</b></li>
+                            <li><i class="dot i"></i>Inactive <b id="legInactive">0</b></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-head">
+                    <h3>Recent customers</h3><button class="btn ghost small" data-goto="customers">View all</button>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Customer</th>
+                                <th>ID</th>
+                                <th>Company</th>
+                                <th>Status</th>
+                                <th>Registered</th>
+                            </tr>
+                        </thead>
+                        <tbody id="recentBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
 
     
 </body>
