@@ -182,6 +182,39 @@
         </section>
         </div>
 
+        <div class="modal" id="formModal" hidden>
+            <div class="modal-box">
+                <div class="modal-head">
+                    <h3 id="formTitle">Add customer</h3><button class="icon-btn" data-close aria-label="Close"><i
+                            class="fa-solid fa-xmark"></i></button>
+                </div>
+                <form id="customerForm" novalidate>
+                    <div class="form-grid">
+                        <div class="field"><label for="fId">Customer ID</label><input id="fId" placeholder="CUST-009"><small
+                                class="error" id="err-fId"></small></div>
+                        <div class="field"><label for="fName">Full name</label><input id="fName" placeholder="Jane Doe"><small
+                                class="error" id="err-fName"></small></div>
+                        <div class="field"><label for="fEmail">Email</label><input id="fEmail" type="email"
+                                placeholder="jane@company.com"><small class="error" id="err-fEmail"></small></div>
+                        <div class="field"><label for="fPhone">Phone</label><input id="fPhone"
+                                placeholder="+94 77 123 4567"><small class="error" id="err-fPhone"></small></div>
+                        <div class="field"><label for="fCompany">Company</label><input id="fCompany"
+                                placeholder="Company name"><small class="error" id="err-fCompany"></small></div>
+                        <div class="field"><label for="fStatus">Status</label><select id="fStatus">
+                                <option>Active</option>
+                                <option>Inactive</option>
+                            </select></div>
+                        <div class="field full"><label for="fAddress">Address</label><textarea id="fAddress" rows="2"
+                                placeholder="Street, city, country"></textarea><small class="error" id="err-fAddress"></small>
+                        </div>
+                    </div>
+                    <div class="modal-foot"><button type="button" class="btn ghost" data-close>Cancel</button><button
+                            type="submit" class="btn primary" id="saveBtn">Save customer</button></div>
+                </form>
+            </div>
+        </div>
+
+
 
 
 
