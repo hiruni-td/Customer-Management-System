@@ -227,7 +227,7 @@
     var fields = ["fId", "fName", "fEmail", "fPhone", "fCompany", "fAddress"];
     function clearErrors() {
         fields.forEach(function (f) { $("err-" + f).textContent = ""; $(f).parentElement.classList.remove("invalid"); });
-    }
+    }ad
     function openForm(id) {
         clearErrors();
         var c = id ? find(id) : null;
